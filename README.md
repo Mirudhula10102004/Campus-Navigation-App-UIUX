@@ -13,8 +13,7 @@ Figma | Google Maps API | Miro | Useberry | Google Stitch
 
 ### 📲 Deliverables
 - Figma Prototype: [https://www.figma.com/design/CPkgRzBoWCOyrpnQIYrzxE/Campus-Navigation-App-%E2%80%94-Mirudhula-K?node-id=0-1&t=0ZCdqc7EEWXKVKyA-1]
-- Report: [Link or file]
-- Screenshots in `/figma_designs`
+- Report: [https://docs.google.com/document/d/1vc68WpE78b_0PVDhRmjAsgnZRaQTskNz/edit?usp=sharing&ouid=117755017510923876389&rtpof=true&sd=true]
 
 ### 🧩 Features
 - Map-based navigation
