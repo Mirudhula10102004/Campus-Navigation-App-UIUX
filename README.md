@@ -12,7 +12,7 @@ Students, especially newcomers, often struggle to navigate large campuses. Exist
 Figma | Google Maps API | Miro | Useberry | Google Stitch
 
 ### 📲 Deliverables
-- Figma Prototype: [Add your Figma link here]
+- Figma Prototype: [https://www.figma.com/design/CPkgRzBoWCOyrpnQIYrzxE/Campus-Navigation-App-%E2%80%94-Mirudhula-K?node-id=0-1&t=0ZCdqc7EEWXKVKyA-1]
 - Report: [Link or file]
 - Screenshots in `/figma_designs`
 
